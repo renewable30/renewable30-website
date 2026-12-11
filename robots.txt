@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://renewable30.github.io/renewable30-website/sitemap.xml
